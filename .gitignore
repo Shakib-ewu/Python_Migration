@@ -1,0 +1,19 @@
+# Data files: never commit real exports (they can hold business or customer data)
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
