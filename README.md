@@ -12,6 +12,11 @@ Beginner Python exercises for **data migration QA**: checking that product data 
 | `basics/04_for.py` | `for` loops, a small old-vs-new stock comparison | No |
 | `basics/05_read_excel.py` | Loading Excel with pandas, filtering, barcode checks | Yes |
 | `basics/06_test_qty.py` | PASS/FAIL tests for a "quantity above 0" filter | Yes |
+| `basics/07_strings.py` | Cleaning and comparing text | No |
+| `basics/08_functions.py` | Functions, `return`, default values | No |
+| `basics/09_sets.py` | Sets, finding missing and repeated values | No |
+| `basics/10_errors.py` | `try` / `except` for bad values | No |
+| `basics/11_csv_files.py` | Writing and reading CSV files | No |
 | `basics/practice.py` | Tasks to solve yourself | No |
 
 ## Setup
