@@ -21,3 +21,20 @@ stock = [
     {"sku": "A2", "qty": 0},
     {"sku": "A3", "qty": 0},
 ]
+
+
+# Task 6: Clean this title (no extra spaces, all lowercase) and print it.
+messy_title = "   RED Hoodie  "
+
+
+# Task 7: Write a function total_value(price, qty) that returns price * qty.
+#         Print the result for price 25 and qty 4.
+
+
+# Task 8: Use the sets below. Print the SKUs that are missing in new_skus.
+old_skus = {"A1", "A2", "A3"}
+new_skus = {"A1", "A3"}
+
+
+# Task 9: Add up the numbers below. Skip any value that is not a number.
+values = ["5", "N/A", "3", ""]
