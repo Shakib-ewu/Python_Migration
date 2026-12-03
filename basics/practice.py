@@ -38,3 +38,32 @@ new_skus = {"A1", "A3"}
 
 # Task 9: Add up the numbers below. Skip any value that is not a number.
 values = ["5", "N/A", "3", ""]
+
+
+# Task 10: Use an f-string to print "Blue Cap: 10.50" from the values below.
+cap_title = "Blue Cap"
+cap_price = 10.5
+
+
+# Task 11: Use a while loop to count down from 5 to 1.
+
+
+# Task 12: In one line, make a list of the prices above 20.
+all_prices = [15, 30, 8, 55]
+
+
+# Task 13: Sort the list below from highest to lowest qty and print it.
+shelf = [
+    {"sku": "B1", "qty": 4},
+    {"sku": "B2", "qty": 11},
+    {"sku": "B3", "qty": 7},
+]
+
+
+# Task 14: Turn the JSON text below into a dict and print the sku.
+json_text = '{"sku": "C1", "qty": 2}'
+
+
+# Task 15: How many days are between the two dates below?
+start = "2025-11-01"
+end = "2025-11-13"

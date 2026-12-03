@@ -17,6 +17,13 @@ Beginner Python exercises for **data migration QA**: checking that product data 
 | `basics/09_sets.py` | Sets, finding missing and repeated values | No |
 | `basics/10_errors.py` | `try` / `except` for bad values | No |
 | `basics/11_csv_files.py` | Writing and reading CSV files | No |
+| `basics/12_fstrings.py` | f-strings, number formats, lined-up columns | No |
+| `basics/13_while.py` | `while` loops, `break`, `continue`, limited retries | No |
+| `basics/14_comprehensions.py` | List, dict and set comprehensions, `any` and `all` | No |
+| `basics/15_sorting.py` | `sorted` with `key=`, `min`, `max`, `Counter` | No |
+| `basics/16_json.py` | JSON text and files, nested data, missing keys | No |
+| `basics/17_dates.py` | Reading, comparing and checking dates | No |
+| `basics/18_compare_report.py` | A full old-vs-new comparison with a PASS/FAIL report | No |
 | `basics/practice.py` | Tasks to solve yourself | No |
 
 ## Setup
