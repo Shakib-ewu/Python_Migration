@@ -67,3 +67,29 @@ json_text = '{"sku": "C1", "qty": 2}'
 # Task 15: How many days are between the two dates below?
 start = "2025-11-01"
 end = "2025-11-13"
+
+
+# Task 16: Unpack the tuple below into three variables and print each one.
+item = ("D1", "Green Bag", 40)
+
+
+# Task 17: Use a regex to print only the codes that are exactly 4 digits.
+codes = ["1234", "12A4", "99", "5678"]
+
+
+# Task 18: Write the three SKUs below to a text file, one per line.
+#          Then read the file and print how many lines it has.
+file_skus = ["E1", "E2", "E3"]
+
+
+# Task 19: Make a dataclass Book with title and price. Create one and print it.
+
+
+# Task 20: Write a function is_even(number). Check it with two assert lines,
+#          one for an even number and one for an odd number.
+
+
+# Task 21: Use pandas to print the names that are in both tables.
+#          (Add "import pandas as pd" first.)
+table_a = {"name": ["Pen", "Cup", "Bag"]}
+table_b = {"name": ["Cup", "Bag", "Hat"]}

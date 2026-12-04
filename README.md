@@ -24,6 +24,12 @@ Beginner Python exercises for **data migration QA**: checking that product data 
 | `basics/16_json.py` | JSON text and files, nested data, missing keys | No |
 | `basics/17_dates.py` | Reading, comparing and checking dates | No |
 | `basics/18_compare_report.py` | A full old-vs-new comparison with a PASS/FAIL report | No |
+| `basics/19_tuples.py` | Tuples, unpacking, `zip`, `enumerate` | No |
+| `basics/20_regex.py` | Checking and cleaning text with patterns | No |
+| `basics/21_files.py` | Text files and folders with `pathlib` | No |
+| `basics/22_classes.py` | Classes with `@dataclass`, methods | No |
+| `basics/23_testing.py` | Writing tests with `unittest` | No |
+| `basics/24_pandas_compare.py` | Comparing two tables with `merge` and `groupby` | No |
 | `basics/practice.py` | Tasks to solve yourself | No |
 
 ## Setup
